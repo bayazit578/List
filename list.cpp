@@ -245,4 +245,5 @@ void list_dump_graphviz(List* cnucok, const char* filename, int* file_number) {
     printf(GREEN "DOT file created: list.dot" RESET "\n");
 
     *file_number = create_png_n_svg(filename);
+    fclose(dot_file);
 }
